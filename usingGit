@@ -1,0 +1,35 @@
+Using Git
+1. Command Line (Most Popular)
+2. IDE / Code Editors (Like VSCode).
+3. Graphical User Interface (Like GitKraken).
+
+
+Configuring Git
+1. git config --global user.name "my name"
+2. git config --global user.email "my email"
+3. git config --list
+
+Basic git Command
+1. Clone - clonning a repo on our local machine
+2. status -displays the state of the code
+
+Commiting Cmd 
+1. add - adds new or changed files in your working directory to the git statging area.
+       git add <-filename->
+
+2. commit - it is the record of change.
+            git commit -m "some message"
+
+3. puch - upload local repo content to remote repo
+        git puch origin main
+
+
+New Git repo
+1. init - used to create a new git repo -- git init
+git remote add origin link
+git remote -v (to verify remote)
+git branch (to chech branch)
+git branch - M main(to rename branch)
+git puch origin main
+
+
