@@ -1,0 +1,8 @@
+Git Branches
+1. it is used to 
+
+All Branch Commands
+1. git branch (to check whihhc branch you are in )
+2. git branch -M main (to rename branch)
+3. git checkout <- branch name ->
+4. git branch -d <- branch name ->
